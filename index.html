@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Mekar Jaya - Top Up Game</title>
+    <style>
+        :root {
+            --bg-color: #0a0e17;
+            --card-bg: #161b22;
+            --text-color: #f0f6fc;
+            --accent-color: #3b82f6; 
+            --border-color: #30363d;
+            --success-color: #2ea043; 
+        }
+
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+        }
+        
+        header { 
+            background: linear-gradient(180deg, #1e293b 0%, #0a0e17 100%);
+            padding: 30px 15px; 
+            text-align: center; 
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        header h1 { margin: 0; font-size: 24px; color: var(--accent-color); text-transform: uppercase; }
+
+        .container { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 20px; 
+            padding: 20px; 
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card { 
+            background: var(--card-bg); 
+            border-radius: 15px; 
+            overflow: hidden; 
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img { width: 100%; height: 160px; object-fit: cover; border-bottom: 1px solid var(--border-color); }
+
+        .card-body { padding: 15px; flex-grow: 1; }
+        
+        .nama-game { font-size: 18px; font-weight: bold; margin-bottom: 12px; text-align: center; }
+
+        .harga-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .harga-table td { padding: 8px 0; border-bottom: 1px solid #21262d; }
+        .harga-table td.price { text-align: right; font-weight: bold; color: var(--success-color); }
+
+        .btn-wa { 
+            background: #25d366; 
+            color: white; 
+            text-align: center; 
+            text-decoration: none; 
+            padding: 12px; 
+            border-radius: 8px; 
+            font-size: 14px; 
+            font-weight: bold;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Toko Mekar Jaya</h1>
+    <p>Top Up Cepat & Terpercaya</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu_Jins7QrbbE2V2o-7Z9SJnizlG0apaiKG1Fid7LBGA&s=10" alt="MLBB">
+        <div class="card-body">
+            <h3 class="nama-game">Mobile Legends</h3>
+            <table class="harga-table">
+                <tr><td>86 Diamonds</td><td class="price">Rp 20.000</td></tr>
+                <tr><td>257 Diamonds</td><td class="price">Rp 60.000</td></tr>
+            </table>
+            <a href="https://api.whatsapp.com/send?phone=6289682003401&text=Halo%20Mekar%20Jaya,%20mau%20Top%20Up%20MLBB" class="btn-wa">Order via WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS1sE8CCosyCxCjuYtnCz0QDwPs_f7ICgm30AHQSpwHQ&s=10" alt="PUBG">
+        <div class="card-body">
+            <h3 class="nama-game">PUBG Mobile</h3>
+            <table class="harga-table">
+                <tr><td>60 UC</td><td class="price">Rp 15.000</td></tr>
+            </table>
+            <a href="https://api.whatsapp.com/send?phone=6289682003401&text=Halo%20Mekar%20Jaya,%20mau%20Top%20Up%20PUBG" class="btn-wa">Order via WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://play-lh.googleusercontent.com/Tzh1vMigK1Cn7_KIaMvKBVQRQapIMWMMqqyA6UqJTAYRpino4vvX6ZvYcVjZ_D8g19-DfHKCVeO2QPWl8vHGzw=w240-h480-rw" alt="Free Fire">
+        <div class="card-body">
+            <h3 class="nama-game">Free Fire</h3>
+            <table class="harga-table">
+                <tr><td>70 Diamonds</td><td class="price">Rp 10.000</td></tr>
+            </table>
+            <a href="https://api.whatsapp.com/send?phone=6289682003401&text=Halo%20Mekar%20Jaya,%20mau%20Top%20Up%20Free%20Fire" class="btn-wa">Order via WhatsApp</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
